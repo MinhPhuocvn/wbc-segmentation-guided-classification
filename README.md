@@ -1,7 +1,5 @@
 # Does nucleus/cytoplasm segmentation help white blood cell classification?
 
-Course project, Introduction to Deep Learning — Nguyen Minh Phuoc.
-
 On the Raabin-WBC dataset [1] the project:
 
 1. **Classification baseline** — fine-tunes an ImageNet-pretrained ResNet18 to classify five WBC types (basophil, eosinophil, lymphocyte, monocyte, neutrophil).
