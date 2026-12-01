@@ -1,0 +1,16 @@
+# dataset images and masks (download separately, see README)
+data/raw/
+data/masks/
+*.zip
+*.rar
+
+# checkpoints (shared via Google Drive, see README)
+*.pt
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+
+.venv/
+results/
